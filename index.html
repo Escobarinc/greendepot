@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GREENDEPOT | Rekultivace, renovace a údržba pozemků</title>
+  <meta name="description" content="Čištění, rekultivace, obnova zahrad a profesionální údržba pozemků po celé České republice.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true">
+  <defs>
+    <symbol id="leaf" viewBox="0 0 24 24"><path d="M5 19C-1 12 3 4 12 3l10-1-.5 9C21 20 12 24 5 19ZM3 22 15 10"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="exit" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5"/><path d="M10 8v8l6-4Z"/></symbol>
+  </defs>
+</svg>
+<div class="sheet" id="uvod">
+  <header class="site-header">
+    <a class="brand" href="#uvod" aria-label="GREENDEPOT – úvod"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#leaf"/></svg><span>GREEN<span>DEPOT</span></span></a>
+    <nav id="menu" aria-label="Hlavní navigace">
+      <a href="#sluzby">Služby</a>
+      <a href="#realizace">Realizace</a>
+      <a href="#postup">Jak pracujeme</a>
+      <button data-panel="about">O nás</button>
+      <button data-panel="contact">Kontakt</button>
+    </nav>
+    <button class="pill top-cta" data-panel="request">Nezávazná poptávka <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#up"/></svg></button>
+    <button class="toggle" aria-controls="menu" aria-expanded="false" aria-label="Menu"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </header>
+  <main>
+    <section id="hero" aria-labelledby="headline">
+      <div class="scene" aria-hidden="true">
+        <video class="film" src="assets/uvod.mp4" poster="assets/uvod.webp" width="1280" height="720" muted loop playsinline preload="auto" tabindex="-1"></video>
+      </div>
+      <div class="intro">
+        <p class="eyebrow">Rekultivace · Renovace · Údržba</p>
+        <h1 id="headline">Proměníme<br>zanedbaný pozemek<br>v upravený prostor.</h1>
+        <p class="lead">Čištění, rekultivace, obnova zahrad a profesionální údržba<br> pozemků po celé České republice.</p>
+        <div class="actions">
+          <a class="pill" href="#sluzby">Naše služby <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#chevron"/></svg></a>
+          <button class="pill glass" data-panel="gallery"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#play"/></svg>Realizace</button>
+        </div>
+      </div>
+      <button class="film-toggle" aria-label="Pozastavit video" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path class="bars" d="M8.5 6v12M15.5 6v12"/><path class="tri" d="M8 5.5v13l10.5-6.5Z"/></svg></button>
+    </section>
+    <section id="promena" aria-labelledby="change">
+      <div class="stage">
+        <img class="main-shot" src="assets/promena.webp" alt="" width="1536" height="1024" loading="lazy">
+        <img class="before" src="assets/pred.webp" alt="" width="1536" height="1024" loading="lazy">
+        <img class="after" src="assets/po.webp" alt="" width="1536" height="1024" loading="lazy">
+        <div class="stage-text">
+          <p class="eyebrow">Před a po</p>
+          <h2 id="change">Stejný pozemek,<br>nový začátek.</h2>
+        </div>
+        <div class="compare">
+          <button data-state="0">Před</button>
+          <div class="track">
+            <input type="range" min="0" max="100" value="50" aria-label="Proměna pozemku před úpravou a po ní" aria-valuetext="Průběh proměny">
+            <span class="knob"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span>
+          </div>
+          <button data-state="100">Po</button>
+        </div>
+      </div>
+    </section>
+    <section id="sluzby" aria-label="Naše služby">
+      <button class="service" data-service="0">
+        <img src="assets/drevo.webp" width="660" height="328" alt="" loading="lazy">
+        <strong>Čištění pozemků</strong>
+        <span class="summary">Odstranění náletů, křovin a<br> a nepořádku.</span>
+        <span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg></span>
+      </button>
+      <button class="service" data-service="1">
+        <img src="assets/zemina.webp" width="628" height="420" alt="" loading="lazy">
+        <strong>Rekultivace</strong>
+        <span class="summary">Úprava a obnovení půdního<br> fondu.</span>
+        <span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg></span>
+      </button>
+      <button class="service" data-service="2">
+        <img src="assets/travnik.webp" width="660" height="324" alt="" loading="lazy">
+        <strong>Renovace zahrad</strong>
+        <span class="summary">Obnova a modernizace<br> stávající zahrady.</span>
+        <span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg></span>
+      </button>
+      <button class="service" data-service="3">
+        <img src="assets/nuzky.webp" width="660" height="330" alt="" loading="lazy">
+        <strong>Údržba zeleně</strong>
+        <span class="summary">Pravidelná péče o zahrady<br> a pozemky.</span>
+        <span class="go"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg></span>
+      </button>
+    </section>
+    <section id="postup" aria-labelledby="process">
+      <h2 id="process">Jak probíhá realizace?</h2>
+      <ol>
+        <li>
+          <span class="step-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="m15.5 15.5 6 6"/></svg></span>
+          <strong>1. Posouzení</strong>
+          <p>Prohlídka a návrh řešení.</p>
+        </li>
+        <li>
+          <span class="step-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 2h11l6 5v15H4zM14 2v6h7M7 6h4M7 11h10M7 14.5h11M7 18h6m2 0h3"/></svg></span>
+          <strong>2. Plán a nabídka</strong>
+          <p>Jasný postup a cena.</p>
+        </li>
+        <li>
+          <span class="step-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="1" y="18" width="12" height="3" rx="1.5"/><path d="M2 16v-3h3l1-5h4l2 8H2Zm3-3h6m1-5 5-5 2 1 3 12-2 2-2-12-5 6m7 6v3h-5l2-3z"/></svg></span>
+          <strong>3. Realizace</strong>
+          <p>Kompletní úpravy pozemku.</p>
+        </li>
+        <li>
+          <span class="step-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#leaf"/></svg></span>
+          <strong>4. Předání</strong>
+          <p>Upravený a připravený prostor.</p>
+        </li>
+      </ol>
+    </section>
+    <section id="realizace" aria-labelledby="projects">
+      <div class="banner">
+        <img src="assets/zahrada.webp" width="1536" height="1024" alt="Zahradní schody mezi okrasnými trávami a kvetoucími záhony" loading="lazy">
+        <p class="eyebrow">Realizace</p>
+        <h2 id="projects">Proměny,<br>které mají smysl.</h2>
+        <button class="pill" data-panel="gallery">Prohlédnout realizace <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#chevron"/></svg></button>
+      </div>
+    </section>
+  </main>
+</div>
+<dialog id="detail" aria-labelledby="detail-title">
+  <button class="close" aria-label="Zavřít" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#exit"/></svg></button>
+  <h2 id="detail-title"></h2>
+  <div id="info" hidden>
+    <p></p>
+    <button class="pill dark" data-panel="request">Nezávazná poptávka <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#up"/></svg></button>
+  </div>
+  <div id="gallery" hidden>
+    <figure>
+      <img alt="" width="1536" height="1024" loading="lazy">
+      <figcaption aria-live="polite"></figcaption>
+    </figure>
+    <div class="gallery-controls">
+      <button class="round" data-direction="-1" aria-label="Předchozí obrázek"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#chevron"/></svg></button>
+      <button class="pill dark" id="autoplay">Přehrát</button>
+      <button class="round" data-direction="1" aria-label="Další obrázek"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#chevron"/></svg></button>
+    </div>
+  </div>
+  <div id="request" hidden>
+    <form>
+      <label>Jméno<input name="person" required autocomplete="name" maxlength="80" placeholder="Jméno a příjmení"></label>
+      <label>E-mail<input name="email" type="email" autocomplete="email" required maxlength="160" placeholder="vas@email.cz"></label>
+      <label>Telefon (nepovinné)<input name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="+420"></label>
+      <label>Služba<select name="service"><option>Více služeb / potřebuji poradit</option></select></label>
+      <label>Popis pozemku<textarea name="notes" rows="3" maxlength="2000" required placeholder="V jaké obci je pozemek, jak je velký a co potřebujete upravit?"></textarea></label>
+      <p class="note">Online odesílání připravujeme. Text poptávky si zatím můžete uložit nebo zkopírovat.</p>
+      <button class="pill dark">Připravit text poptávky</button>
+    </form>
+    <div class="draft" hidden>
+      <p id="draft-state" tabindex="-1"></p>
+      <textarea rows="7" readonly aria-label="Text poptávky"></textarea>
+      <div class="buttons">
+        <button id="save" class="pill dark">Uložit jako TXT</button>
+        <button id="copy" class="pill">Kopírovat</button>
+        <button id="edit" class="pill">Upravit</button>
+      </div>
+      <p role="status"></p>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>
